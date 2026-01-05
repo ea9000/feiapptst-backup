@@ -1,0 +1,148 @@
+<resources>
+    <string name="title_activity_image">ImageActivity</string>
+    <string name="title_activity_draw">DrawActivity</string>
+    <string name="title_activity_password">ChangePasswordActivity</string>
+    <string name="app_name" >NFCTag</string>
+    <string name="TAG_ID">WSDZ10m</string>
+    <string name="adjust">調整</string>
+    <string name="picture">画像</string>
+    <string name="text">テキスト</string>
+    <string name="action_settings">設定</string>
+    <string name="password_settings">パスワード</string>
+    <string name="action_language">言語/Language</string>
+    <string name="text_startview">下の画像エリアをタップして画像を選択できます</string>
+    <string name="text_brightness">明るさ</string>
+    <string name="text_contrast">コントラスト</string>
+
+    <string name="text_effect">画像化</string>
+    <string-array name="filters">
+        <item>白黒</item>
+        <item>グレースケール</item>
+        <item>モジュール化</item>
+        <item>スケッチ</item>
+        <item>ネオン化</item>
+        <item>ポートレート化</item>
+        <item>カラーブロック</item>
+        <item>ドット化</item>
+    </string-array>
+    <string-array name="ptionsMenu">
+
+        <item>暗号化のオン/オフ</item>
+        <item>パスワード入力</item>
+        <item>パスワード変更</item>
+        <item>ヘルプ</item>
+        <item>UID</item>
+    </string-array>
+
+
+    <string name="Exit_presentation">もう一度タップするとアプリが終了します</string>
+    <string name="Already_saved">保存済み</string>
+    <string name="approach">ステッカーに近づけてください</string>
+    <string name="input_or_not">このカードは暗号化されています。パスワードを入力しますか？</string>
+    <string name="reinput_or_not">パスワードが変更されました。再入力しますか？</string>
+    <string name="unrecognized">認識されないタグタイプ？</string>
+    <string name="tips">システムのヒント</string>
+    <string name="reapproach">もう一度ステッカーに近づけてください</string>
+    <string name="change_success">パスワードの変更に成功しました</string>
+    <string name="change_failed">パスワードの変更に失敗しました</string>
+    <string name="add_success">パスワードの追加に成功しました</string>
+    <string name="add_failed">パスワードの追加に失敗しました</string>
+    <string name="check_success">パスワードの確認に成功しました</string>
+    <string name="check_failed">パスワードの確認に失敗しました</string>
+
+    <string name="txfail">ステッカーが通信範囲外です。もう一度お試しください</string>
+    <string name="refresh">画面を更新中です...ステッカーを動かさないでください</string>
+    <string name="auth_fail">パスワードが間違っています。認証に失敗しました</string>
+    <string name="hold">ステッカーを動かさないでください。転送のカウントダウンが始まります</string>
+    <string name="nopassword">ヒント：このステッカーには現在パスワードが設定されていないか、パスワードが無効になっています</string>
+    <string name="txsuccess">更新が完了しました。ステッカーをご確認ください</string>
+    <string name="update_successful">更新に成功しました</string>
+    <string name="txing">更新中...</string>
+    <string name="txready">ステッカーを携帯電話のNFCエリアに近づけて、内容を更新してください</string>
+    <string name="mode_path">デフォルト</string>
+    <string name="mode_line">直線</string>
+    <string name="mode_rectangle">長方形</string>
+    <string name="mode_circle">円形</string>
+    <string name="open">開く</string>
+    <string name="close">閉じる</string>
+    <string name="add_password_title">パスワードを追加</string>
+    <string name="change_password_title">パスワードを変更</string>
+    <string name="Sure">確定</string>
+    <string name="Cancel">キャンセル</string>
+    <string name="YES">はい</string>
+    <string name="NO">いいえ</string>
+    <string name="addMessage">パスワードを追加しますか？</string>
+    <string name="changeMessage">パスワードを変更しますか？</string>
+    <string name="old_password">古いパスワード:</string>
+    <string name="new_password">新しいパスワード:</string>
+    <string name="sure_password">確認パスワード:</string>
+    <string name="input_password">パスワードを入力:</string>
+    <string name="input_pass">パスワード入力</string>
+    <string name="commit">送信</string>
+    <string name="checkNFC">NFCがオンになっていません。オンにしますか？</string>
+    <string name="go_open">設定に行く</string>
+    <string name="gallery">ギャラリー</string>
+    <string name="add_textBipmap">テキスト画像を追加</string>
+    <string name="help">ヘルプ</string>
+    <string name="update">バージョン更新</string>
+    <string name="updateMessage">新しいバージョンがあります。インストールしますか？</string>
+    <string name="chooseColor">色を選択</string>
+    <string name="customcolor">カスタムカラー</string>
+    <string name="red">赤</string>
+    <string name="green">緑</string>
+    <string name="blue">青</string>
+    <string name="Save">保存</string>
+    <string name="change_textsize">テキストサイズ</string>
+    <string name="change_typeface">フォント変更</string>
+    <string name="delete_pic">削除</string>
+    <string name="edit_pic">落書き</string>
+
+    <string name="E1_54inchY">1.54インチ電子ペーパーY</string>
+    <string name="E1_54inchB">1.54インチ電子ペーパーB</string>
+    <string name="E2_13inch">2.13インチ電子ペーパー</string>
+    <string name="E2_9inch">2.9インチ電子ペーパー</string>
+    <string name="E2_9inchB">2.9インチ電子ペーパーB</string>
+    <string name="E4_2inch">4.2インチ電子ペーパー</string>
+    <string name="E4_2inchB">4.2インチ電子ペーパーB</string>
+    <string name="E7_5inch">7.5インチ電子ペーパー</string>
+    <string name="E7_5inch_HD">7.5インチHD電子ペーパー</string>
+    <string name="E2_7inch">2.7インチ電子ペーパー</string>
+    <string name="select_size">電子ペーパーのモデルを選択</string>
+
+    <string name="Got_it">わかりました</string>
+    <string name ="NFC_is_connected">NFC接続済み</string>
+    <string name="Try">今すぐ体験</string>
+    <string name="Please_input">入力してください</string>
+    <string name="tips4">携帯電話のNFCエリアを画面に近づけて更新してください</string>
+
+    <string name="open_close_encryption">タグをNFCエリアに近づけると、暗号化をオン/オフできます</string>
+    <string name="password">パスワード:</string>
+    <string name="encryption">暗号化:</string>
+    <string name="encryption_switch">暗号化のオン/オフ</string>
+    <string name="encryption_on">暗号化が成功しました</string>
+    <string name="encryption_off">暗号化が解除されました</string>
+    <string name="password_error">パスワードが間違っています</string>
+    <string name="password_check">パスワードの長さが不十分または空です</string>
+
+    <string name="verify_password">パスワードを確認</string>
+    <string name="rule_text">0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ`¬!"£$%^*()~=#{}[];':,./?/*-_+&#060;&#062;&#064;&#038;</string>
+    <string name="password_type">4～15文字のパスワードをサポート</string>
+    <string name="back">戻る</string>
+    <string name="change_password">タグをNFCエリアに近づけると、パスワードを変更できます</string>
+    <string name="old_password_error">古いパスワードが間違っています。パスワード変更に失敗しました</string>
+    <string name="password_no_match">新しいパスワードと確認用パスワードが一致しません。再入力してください！</string>
+
+    <string name="IO_error">NFC IOエラー !!!</string>
+    <string name="old_password_error_prompt">古いパスワードが間違っています</string>
+    <string name="Passwordless_firmware">パスワードなしファームウェア</string>
+    <string name="Get_uid">UIDを取得</string>
+    <string name="Get_uid_prompt">タグをNFCエリアに近づけると、UIDを取得できます</string>
+    <string name="Choose_e_Paper_model">電子ペーパーのモデルを選択してください</string>
+
+    <string name="colours">カラー</string>
+
+    <string name="confirm_delete">この写真を削除してもよろしいですか？</string>
+
+    <string name="Algorithm_activation">アルゴリズムを有効にする...</string>
+    <string name="Algorithm_activation_END">アルゴリズムのアクティベーションが成功しました</string>
+</resources>

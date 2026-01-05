@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="text_view_uid0" type="id"/>
+    <item name="text_view_uid1" type="id"/>
+    <item name="text_view_uid2" type="id"/>
+    <item name="text_view_uid3" type="id"/>
+    <item name="text_view_uid4" type="id"/>
+    <item name="text_view_uid5" type="id"/>
+    <item name="text_view_uid6" type="id"/>
+    <item name="text_view_uid8" type="id"/>
+    <item name="text_view_uid9" type="id"/>
+    <item name="text_view_uid10" type="id"/>
+    <item name="text_view_uid11" type="id"/>
+    <item name="text_view_uid12" type="id"/>
+    <item name="text_view_uid13" type="id"/>
+    <item name="text_view_uid14" type="id"/>
+    <item name="text_view_uid15" type="id"/>
+    <item name="text_view_uid16" type="id"/>
+    <item name="text_view_uid17" type="id"/>
+</resources>

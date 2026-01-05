@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".activity.WelcomeActivity">
+    <androidx.viewpager.widget.ViewPager
+        android:id="@+id/vp_welcome"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="visible"
+        android:layout_alignParentTop="true"
+        >
+    </androidx.viewpager.widget.ViewPager>
+
+    <RelativeLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="50dp"
+        android:layout_marginRight="50dp"
+        android:layout_alignParentRight="true">
+        <TextView
+            android:id="@+id/tv_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:layout_gravity="right"
+            android:text="5"
+            android:textColor="@color/white"
+            android:visibility="gone"
+            android:background="@drawable/bgtextview"
+            />
+
+    </RelativeLayout>
+
+    <LinearLayout
+        android:id="@+id/dot_layout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="10dp"
+        android:orientation="horizontal">
+        <View
+            android:id="@+id/dot_1"
+            android:layout_width="10dip"
+            android:layout_height="10dip"
+            android:layout_marginLeft="2dip"
+            android:layout_marginRight="2dip"
+            android:background="@drawable/bgpoint0" />
+        <View
+            android:id="@+id/dot_2"
+            android:layout_width="10dip"
+            android:layout_height="10dip"
+            android:layout_marginLeft="2dip"
+            android:layout_marginRight="2dip"
+            android:background="@drawable/bgpoint0" />
+        <View
+            android:id="@+id/dot_3"
+            android:layout_width="10dip"
+            android:layout_height="10dip"
+            android:layout_marginLeft="2dip"
+            android:layout_marginRight="2dip"
+            android:background="@drawable/bgpoint0" />
+        <View
+            android:id="@+id/dot_4"
+            android:layout_width="10dip"
+            android:layout_height="10dip"
+            android:layout_marginLeft="2dip"
+            android:layout_marginRight="2dip"
+            android:background="@drawable/bgpoint0"
+            />
+
+    </LinearLayout>
+
+
+    <Button
+        android:id="@+id/bt_toMainActivity"
+        android:layout_width="150dp"
+        android:layout_height="wrap_content"
+        android:layout_above="@+id/dot_layout"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="10dp"
+        android:background="@drawable/bgbutton"
+        android:gravity="center"
+        android:text="@string/Try"
+        android:textColor="#ffffff"
+        android:textSize="18sp"
+        android:visibility="invisible" />
+
+</RelativeLayout>

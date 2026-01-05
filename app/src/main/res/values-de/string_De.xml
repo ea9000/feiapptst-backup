@@ -1,0 +1,148 @@
+<resources>
+    <string name="title_activity_image">ImageActivity</string>
+    <string name="title_activity_draw">DrawActivity</string>
+    <string name="title_activity_password">ChangePasswordActivity</string>
+    <string name="app_name" >NFCTag</string>
+    <string name="TAG_ID">WSDZ10m</string>
+    <string name="adjust">Anpassen</string>
+    <string name="picture">Bild</string>
+    <string name="text">Text</string>
+    <string name="action_settings">Einstellungen</string>
+    <string name="password_settings">Passwort</string>
+    <string name="action_language">Sprache/Language</string>
+    <string name="text_startview">Sie können ein Bild auswählen, indem Sie auf den unten stehenden Bildbereich klicken</string>
+    <string name="text_brightness">Helligkeit</string>
+    <string name="text_contrast">Kontrast</string>
+
+    <string name="text_effect">Bildbearbeitung</string>
+    <string-array name="filters">
+        <item>Rein Schwarz-Weiß</item>
+        <item>Graustufen</item>
+        <item>Modular</item>
+        <item>Skizze</item>
+        <item>Neon</item>
+        <item>Porträt</item>
+        <item>Farbblöcke</item>
+        <item>Störungen</item>
+    </string-array>
+    <string-array name="ptionsMenu">
+
+        <item>Verschlüsselung ein/aus</item>
+        <item>Passwort eingeben</item>
+        <item>Passwort ändern</item>
+        <item>Hilfe</item>
+        <item>UID</item>
+    </string-array>
+
+
+    <string name="Exit_presentation">Ein weiteres Tippen beendet die App</string>
+    <string name="Already_saved">Bereits gespeichert</string>
+    <string name="approach">Bitte nähern Sie sich dem Sticker</string>
+    <string name="input_or_not">Diese Karte ist verschlüsselt. Möchten Sie das Passwort eingeben?</string>
+    <string name="reinput_or_not">Das Passwort wurde geändert. Möchten Sie es erneut eingeben?</string>
+    <string name="unrecognized">Unbekannter Tag-Typ?</string>
+    <string name="tips">Systemhinweis</string>
+    <string name="reapproach">Bitte nähern Sie sich erneut dem Sticker</string>
+    <string name="change_success">Passwort erfolgreich geändert</string>
+    <string name="change_failed">Passwortänderung fehlgeschlagen</string>
+    <string name="add_success">Passwort erfolgreich hinzugefügt</string>
+    <string name="add_failed">Passwort hinzufügen fehlgeschlagen</string>
+    <string name="check_success">Passwortvalidierung erfolgreich</string>
+    <string name="check_failed">Passwortvalidierung fehlgeschlagen</string>
+
+    <string name="txfail">Sticker außerhalb des Kommunikationsbereichs, bitte erneut versuchen</string>
+    <string name="refresh">Bildschirm wird aktualisiert... Bitte bewegen Sie den Sticker nicht</string>
+    <string name="auth_fail">Passwort falsch, Authentifizierung fehlgeschlagen</string>
+    <string name="hold">Bitte bewegen Sie den Sticker nicht, der Übertragungstimer startet</string>
+    <string name="nopassword">Hinweis: Dieser Sticker hat derzeit kein Passwort oder die Passwortfunktion ist deaktiviert</string>
+    <string name="txsuccess">Update abgeschlossen, bitte sehen Sie sich den Sticker an</string>
+    <string name="update_successful">Update erfolgreich</string>
+    <string name="txing">Aktualisierung läuft...</string>
+    <string name="txready">Bitte bringen Sie den Sticker in den NFC-Bereich Ihres Handys, um den Inhalt zu aktualisieren</string>
+    <string name="mode_path">Standard</string>
+    <string name="mode_line">Linie</string>
+    <string name="mode_rectangle">Rechteck</string>
+    <string name="mode_circle">Kreis</string>
+    <string name="open">Öffnen</string>
+    <string name="close">Schließen</string>
+    <string name="add_password_title">Passwort hinzufügen</string>
+    <string name="change_password_title">Passwort ändern</string>
+    <string name="Sure">Bestätigen</string>
+    <string name="Cancel">Abbrechen</string>
+    <string name="YES">Ja</string>
+    <string name="NO">Nein</string>
+    <string name="addMessage">Möchten Sie ein Passwort hinzufügen?</string>
+    <string name="changeMessage">Möchten Sie das Passwort ändern?</string>
+    <string name="old_password">Altes Passwort:</string>
+    <string name="new_password">Neues Passwort:</string>
+    <string name="sure_password">Passwort bestätigen:</string>
+    <string name="input_password">Passwort eingeben:</string>
+    <string name="input_pass">Passwort eingeben</string>
+    <string name="commit">Absenden</string>
+    <string name="checkNFC">NFC ist nicht aktiviert, möchten Sie es aktivieren?</string>
+    <string name="go_open">Jetzt aktivieren</string>
+    <string name="gallery">Galerie</string>
+    <string name="add_textBipmap">Textbild hinzufügen</string>
+    <string name="help">Hilfe</string>
+    <string name="update">Versionsupdate</string>
+    <string name="updateMessage">Es gibt eine neue Version. Möchten Sie sie installieren?</string>
+    <string name="chooseColor">Farbe wählen</string>
+    <string name="customcolor">Benutzerdefinierte Farbe</string>
+    <string name="red">Rot</string>
+    <string name="green">Grün</string>
+    <string name="blue">Blau</string>
+    <string name="Save">Speichern</string>
+    <string name="change_textsize">Textgröße ändern</string>
+    <string name="change_typeface">Schriftart ändern</string>
+    <string name="delete_pic">Löschen</string>
+    <string name="edit_pic">Kritzeln</string>
+
+    <string name="E1_54inchY">1,54 Zoll E-Ink Display Y</string>
+    <string name="E1_54inchB">1,54 Zoll E-Ink Display B</string>
+    <string name="E2_13inch">2,13 Zoll E-Ink Display</string>
+    <string name="E2_9inch">2,9 Zoll E-Ink Display</string>
+    <string name="E2_9inchB">2,9 Zoll E-Ink Display B</string>
+    <string name="E4_2inch">4,2 Zoll E-Ink Display</string>
+    <string name="E4_2inchB">4,2 Zoll E-Ink Display B</string>
+    <string name="E7_5inch">7,5 Zoll E-Ink Display</string>
+    <string name="E7_5inch_HD">7,5 Zoll HD E-Ink Display</string>
+    <string name="E2_7inch">2,7 Zoll E-Ink Display</string>
+    <string name="select_size">Wählen Sie das E-Ink Display Modell</string>
+
+    <string name="Got_it">Verstanden</string>
+    <string name="NFC_is_connected">NFC verbunden</string>
+    <string name="Try">Jetzt ausprobieren</string>
+    <string name="Please_input">Bitte eingeben</string>
+    <string name="tips4">Bringen Sie die NFC-Schnittstelle Ihres Handys an den Bildschirm, um zu aktualisieren</string>
+
+    <string name="open_close_encryption">Bringen Sie den Sticker in den NFC-Bereich, um die Verschlüsselung ein/aus zu schalten</string>
+    <string name="password">Passwort:</string>
+    <string name="encryption">Verschlüsselung:</string>
+    <string name="encryption_switch">Verschlüsselung ein/aus</string>
+    <string name="encryption_on">Verschlüsselung erfolgreich aktiviert</string>
+    <string name="encryption_off">Verschlüsselung erfolgreich deaktiviert</string>
+    <string name="password_error">Falsches Passwort</string>
+    <string name="password_check">Passwort ist zu kurz oder leer</string>
+
+    <string name="verify_password">Passwort verifizieren</string>
+    <string name="rule_text">0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ`¬!"£$%^*()~=#{}[];':,./?/*-_+&#060;&#062;&#064;&#038;</string>
+    <string name="password_type">Unterstützt 4-15 Zeichen</string>
+    <string name="back">Zurück</string>
+    <string name="change_password">Bringen Sie den Sticker in den NFC-Bereich, um das Passwort zu ändern</string>
+    <string name="old_password_error">Altes Passwort falsch, Passwortänderung fehlgeschlagen</string>
+    <string name="password_no_match">Neues Passwort und Bestätigungspasswort stimmen nicht überein. Bitte erneut eingeben!</string>
+
+    <string name="IO_error">NFC IO Fehler !!!</string>
+    <string name="old_password_error_prompt">Altes Passwort falsch</string>
+    <string name="Passwordless_firmware">Firmware ohne Passwort</string>
+    <string name="Get_uid">UID abrufen</string>
+    <string name="Get_uid_prompt">Bringen Sie den Sticker in den NFC-Bereich, um die UID zu erhalten</string>
+    <string name="Choose_e_Paper_model">Wählen Sie das E-Ink Display Modell</string>
+
+    <string name="colours">Farben</string>
+
+    <string name="confirm_delete">Möchten Sie dieses Bild löschen?</string>
+
+    <string name="Algorithm_activation">Algorithmus wird aktiviert....</string>
+    <string name="Algorithm_activation_END">Algorithmus erfolgreich aktiviert</string>
+</resources>

@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <Button
+            android:id="@+id/btn1_54Y"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginRight="20dp"
+            android:background="@drawable/btn_selector"
+            android:onClick="onClick_btn154Y"
+            android:text="@string/E1_54inchY"
+            android:textColor="@color/white" />
+
+        <Button
+            android:id="@+id/btn1_54B"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginRight="20dp"
+            android:background="@drawable/btn_selector"
+            android:onClick="onClick_btn154B"
+            android:text="@string/E1_54inchB"
+            android:textColor="@color/white" />
+
+        <Button
+            android:id="@+id/btn2_"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginRight="20dp"
+            android:background="@drawable/btn_selector"
+            android:onClick="onClick_btn213"
+            android:text="@string/E2_13inch"
+            android:textColor="@color/white" />
+
+        <Button
+            android:id="@+id/btn7_5HD2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginRight="20dp"
+            android:background="@drawable/btn_selector"
+            android:onClick="onClick_btn27"
+            android:text="@string/E2_7inch"
+            android:textColor="@color/white" />
+
+        <Button
+            android:id="@+id/btn2_9"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginRight="20dp"
+            android:background="@drawable/btn_selector"
+            android:onClick="onClick_btn29"
+            android:text="@string/E2_9inch"
+            android:textColor="@color/white" />
+
+        <Button
+            android:id="@+id/btn2_9B"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginRight="20dp"
+            android:background="@drawable/btn_selector"
+            android:onClick="onClick_btn29B"
+            android:text="@string/E2_9inchB"
+            android:textColor="@color/white" />
+
+        <Button
+            android:id="@+id/btn4_2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginRight="20dp"
+            android:background="@drawable/btn_selector"
+            android:onClick="onClick_btn42"
+            android:text="@string/E4_2inch"
+            android:textColor="@color/white" />
+
+        <Button
+            android:id="@+id/btn4_2B"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginRight="20dp"
+            android:background="@drawable/btn_selector"
+            android:onClick="onClick_btn42B"
+            android:text="@string/E4_2inchB"
+            android:textColor="@color/white" />
+
+        <Button
+            android:id="@+id/btn7_5"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginRight="20dp"
+            android:background="@drawable/btn_selector"
+            android:onClick="onClick_btn75"
+            android:text="@string/E7_5inch"
+            android:textColor="@color/white" />
+
+        <Button
+            android:id="@+id/btn7_5HD"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginRight="20dp"
+            android:background="@drawable/btn_selector"
+            android:onClick="onClick_btn75HD"
+            android:text="@string/E7_5inch_HD"
+            android:textColor="@color/white" />
+
+    </LinearLayout>
+</ScrollView>

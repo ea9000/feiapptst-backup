@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context="waveshare.feng.nfctag.activity.DrawActivity">
+
+    <RelativeLayout
+        android:id="@+id/activity_draw"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:context="waveshare.feng.nfctag.activity.DrawActivity">
+
+        <waveshare.feng.nfctag.widget.DrawView
+            android:id="@+id/sketchpad"
+            android:layout_width="208dp"
+            android:layout_height="424dp"
+            android:layout_centerHorizontal="true"
+            android:layout_centerVertical="true" />
+
+        <include
+            android:id="@+id/navigation_tab"
+            layout="@layout/navigation_tab"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:layout_centerHorizontal="true" />
+
+        <include
+            android:id="@+id/toolbar"
+            layout="@layout/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+
+    </RelativeLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

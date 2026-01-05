@@ -1,0 +1,148 @@
+<resources>
+    <string name="title_activity_image">ImageActivity</string>
+    <string name="title_activity_draw">DrawActivity</string>
+    <string name="title_activity_password">ChangePasswordActivity</string>
+    <string name="app_name" >NFCTag</string>
+    <string name="TAG_ID">WSDZ10m</string>
+    <string name="adjust">调整</string>
+    <string name="picture">图片</string>
+    <string name="text">文字</string>
+    <string name="action_settings">设置</string>
+    <string name="password_settings">密码</string>
+    <string name="action_language">语言/Language</string>
+    <string name="text_startview">你可以通过点击下方的图片区域选择图片</string>
+    <string name="text_brightness">亮度</string>
+    <string name="text_contrast">对比度</string>
+
+    <string name="text_effect">图像化</string>
+    <string-array name="filters">
+        <item>纯黑白</item>
+        <item>灰阶化</item>
+        <item>模块化</item>
+        <item>素描化</item>
+        <item>霓虹化</item>
+        <item>人像化</item>
+        <item>色块</item>
+        <item>抖动</item>
+    </string-array>
+    <string-array name="ptionsMenu">
+
+        <item>开启/关闭加密</item>
+        <item>输入密码</item>
+        <item>更改密码</item>
+        <item>帮助</item>
+        <item>UID</item>
+    </string-array>
+
+
+    <string name="Exit_presentation">再点一次将退出app</string>
+    <string name="Already_saved">已保存</string>
+    <string name="approach">请靠近贴纸</string>
+    <string name="input_or_not">此卡已加密是否输入密码？</string>
+    <string name="reinput_or_not">密码已被修改是否重新输入密码？</string>
+    <string name="unrecognized">未识别的标签类型？</string>
+    <string name="tips">系统提示</string>
+    <string name="reapproach">请重新靠近贴纸</string>
+    <string name="change_success">密码修改成功</string>
+    <string name="change_failed">密码修改失败</string>
+    <string name="add_success">密码添加成功</string>
+    <string name="add_failed">密码添加失败</string>
+    <string name="check_success">密码验证成功</string>
+    <string name="check_failed">密码验证失败</string>
+
+    <string name="txfail">贴纸离开通信范围，请重试</string>
+    <string name="refresh">正在刷新屏幕...请勿移动贴纸</string>
+    <string name="auth_fail">密码错误，认证失败</string>
+    <string name="hold">请勿移动贴纸,开始传输倒计时</string>
+    <string name="nopassword">提示：此贴纸当前未设置密码或密码已关闭</string>
+    <string name="txsuccess">更新结束，请查看贴纸</string>
+    <string name="update_successful">更新成功</string>
+    <string name="txing">更新中...</string>
+    <string name="txready">请将贴纸靠近手机NFC区域以跟新内容</string>
+    <string name="mode_path">默认</string>
+    <string name="mode_line">直线</string>
+    <string name="mode_rectangle">矩形</string>
+    <string name="mode_circle">圆形</string>
+    <string name="open">打开</string>
+    <string name="close">关闭</string>
+    <string name="add_password_title">添加密码</string>
+    <string name="change_password_title">更改密码</string>
+    <string name="Sure">确定</string>
+    <string name="Cancel">取消</string>
+    <string name="YES">是</string>
+    <string name="NO">否</string>
+    <string name="addMessage">是否添加密码？</string>
+    <string name="changeMessage">是否修改密码？</string>
+    <string name="old_password">旧密码:</string>
+    <string name="new_password">新密码:</string>
+    <string name="sure_password">确认密码:</string>
+    <string name="input_password">输入密码:</string>
+    <string name="input_pass">输入密码</string>
+    <string name="commit">提交</string>
+    <string name="checkNFC">未开启NFC，是否需要开启？</string>
+    <string name="go_open">去开启</string>
+    <string name="gallery">相册</string>
+    <string name="add_textBipmap">添加文字图片</string>
+    <string name="help">帮助</string>
+    <string name="update">版本更新</string>
+    <string name="updateMessage">为您准备了新版本，是否安装？</string>
+    <string name="chooseColor">选择颜色</string>
+    <string name="customcolor">自定义颜色</string>
+    <string name="red">红</string>
+    <string name="green">绿</string>
+    <string name="blue">蓝</string>
+    <string name="Save">保存</string>
+    <string name="change_textsize">文字大小</string>
+    <string name="change_typeface">更改字体</string>
+    <string name="delete_pic">删除</string>
+    <string name="edit_pic">涂鸦</string>
+
+    <string name="E1_54inchY">1.54寸电子墨水屏 Y</string>
+    <string name="E1_54inchB">1.54寸电子墨水屏 B</string>
+    <string name="E2_13inch">2.13寸电子墨水屏</string>
+    <string name="E2_9inch">2.9寸电子墨水屏</string>
+    <string name="E2_9inchB">2.9寸电子墨水屏 B</string>
+    <string name="E4_2inch">4.2寸电子墨水屏</string>
+    <string name="E4_2inchB">4.2寸电子墨水屏 B</string>
+    <string name="E7_5inch">7.5寸电子墨水屏</string>
+    <string name="E7_5inch_HD">7.5寸高清电子墨水屏</string>
+    <string name="E2_7inch">2.7寸电子墨水屏</string>
+    <string name="select_size">选择电子墨水屏型号</string>
+
+    <string name="Got_it">我知道啦</string>
+    <string name ="NFC_is_connected">NFC已连接</string>
+    <string name="Try">立即体验</string>
+    <string name="Please_input">请输入</string>
+    <string name="tips4">请将手机NFC感应区贴紧屏幕进行刷新</string>
+
+    <string name="open_close_encryption">请将标签靠近NFC感应区域，即可开启/关闭加密</string>
+    <string name="password">密码:</string>
+    <string name="encryption">加密:</string>
+    <string name="encryption_switch">开启/关闭加密</string>
+    <string name="encryption_on">开启加密成功</string>
+    <string name="encryption_off">关闭加密成功</string>
+    <string name="password_error">密码错误</string>
+    <string name="password_check">密码长度不足或为空</string>
+
+    <string name="verify_password">验证密码</string>
+    <string name="rule_text">0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ`¬!"£$%^*()~=#{}[];':,./?/*-_+&#060;&#062;&#064;&#038;</string>
+    <string name="password_type">支持4~15位密码</string>
+    <string name="back">返回</string>
+    <string name="change_password">请将标签靠近NFC感应区域，即可更改密码</string>
+    <string name="old_password_error">旧密码错误，修改密码失败</string>
+    <string name="password_no_match">新密码与确认密码不一致，请重新输入!</string>
+
+    <string name="IO_error">NFC IO 错误 !!!</string>
+    <string name="old_password_error_prompt">旧密码错误</string>
+    <string name="Passwordless_firmware">无密码固件</string>
+    <string name="Get_uid">获取UID</string>
+    <string name="Get_uid_prompt">请将标签靠近NFC感应区域，即可获取UID</string>
+    <string name="Choose_e_Paper_model">请选择墨水屏型号</string>
+
+    <string name="colours">彩色</string>
+
+    <string name="confirm_delete">确定删除这张照片?</string>
+
+    <string name="Algorithm_activation">算法激活中....</string>
+    <string name="Algorithm_activation_END">算法激活成功</string>
+</resources>

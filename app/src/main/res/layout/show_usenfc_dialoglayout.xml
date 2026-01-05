@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_centerInParent="true"
+    android:gravity="center"
+
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/tips4"
+        android:textAlignment="center"
+        android:textColor="#ffffff"
+        android:textSize="18sp" />
+
+
+    <ImageView
+        android:id="@+id/iv_tag"
+        android:layout_width="200dp"
+        android:layout_gravity="center"
+        android:layout_height="80dp"
+        android:src="@drawable/ic_tag" />
+    <ImageView
+        android:id="@+id/iv_phone"
+        android:layout_width="match_parent"
+        android:layout_gravity="center"
+        android:layout_height="160dp"
+        android:src="@drawable/ic_phone2" />
+
+    <Button
+        android:id="@+id/bt_ido"
+        android:layout_width="150dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center|center_horizontal|center_vertical"
+        android:background="@drawable/bgbutton"
+        android:text="@string/Got_it"
+        android:textColor="#ffffff"
+        android:textSize="18sp" />
+
+
+</LinearLayout>

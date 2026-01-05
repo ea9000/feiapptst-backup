@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#1497DB</color>
+    <color name="colorPrimaryDark">#1497DB</color>
+    <!--<color name="colorPrimary">#3F51B5</color>
+    <color name="colorPrimaryDark">#303F9F</color>-->
+    <color name="colorAccent">#FF4081</color>
+    <color name="colorPencil">#ED7D6E</color>
+    <color name="colorPen">#72BDC7</color>
+    <color name="colorWater">#8089C2</color>
+    <color name="colorChalk">#68D1C2</color>
+    <color name="colorMarker">#F38F65</color>
+    <color name="colorSoft">#7CCEF2</color>
+    <color name="colorIcFill">#eaeaed</color>
+    <color name="colorMode">#7891F5</color>
+    <color name="pass_view_rect_input">#3DA3FF</color>
+    <color name="regi_line_color">#c8c8c8</color>
+    <color name="white">#ffffff</color>
+    <color name="grey">#f2f0f0</color>
+    <color name="grey1">#c7c1c1</color>
+    <color name="bg_item">#0ff9f7f7</color>
+    <color name="black">#000000</color>
+    <color name="orange">#ff7f00</color>
+    <color name="pink">#f08080</color>
+    <color name="blue">#0202FF</color>
+    <color name="red">#db3434</color>
+    <color name="green">#02FF02</color>
+    <color name="yellow">#ffff00</color>
+    <color name="bt_bg">#1497DB</color>
+    <color name="choose_background">#F5F5F5</color>
+    <color name="chooseColor0">#ffffff</color>
+    <color name="chooseColor1">#eeeeee</color>
+    <color name="chooseColor2">#020202</color>
+    <color name="chooseColor3">#ffbf44</color>
+    <color name="chooseColor4">#ffabab</color>
+    <color name="chooseColor5">#75dde3</color>
+    <color name="chooseColor6">#5890fe</color>
+    <color name="chooseColor7">#ff7fa3</color>
+    <color name="chooseColor8">#17c3ca</color>
+    <color name="chooseColor9">#77d949</color>
+    <color name="chooseColor10">#8da0fd</color>
+    <color name="chooseColor11">#ff686d</color>
+
+
+    <color name="test">#1497DB</color>
+    <color name="test2">#4FA5FA</color>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</resources>

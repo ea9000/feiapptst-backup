@@ -1,0 +1,147 @@
+<resources>
+    <string name="title_activity_image">ImageActivity</string>
+    <string name="title_activity_draw">DrawActivity</string>
+    <string name="title_activity_password">ChangePasswordActivity</string>
+    <string name="app_name">NFCTag</string>
+    <string name="TAG_ID">WSDZ10m</string>
+    <string name="adjust">Adjust</string>
+    <string name="picture">Picture</string>
+    <string name="text">Text</string>
+    <string name="action_settings">Settings</string>
+    <string name="password_settings">Password</string>
+    <string name="action_language">Language/语言</string>
+    <string name="text_startview">You can select the type of image to transfer by clicking on the image area below</string>
+    <string name="text_brightness">Brightness</string>
+    <string name="text_contrast">Contrast</string>
+    <string name="text_effect">Effect</string>
+    <string name="Exit_presentation">Re-point primary general exit app</string>
+    <string name="approach">Please approach the sticker.</string>
+    <string name="input_or_not">Is this card encrypted to enter a password?</string>
+    <string name="reinput_or_not">Has the password been changed to re-enter the password?</string>
+    <string name="unrecognized">Unrecognized label types</string>
+    <string name="tips">System Prompt</string>
+    <string name="reapproach">Please come back to the sticker.</string>
+    <string name="change_success">Successful password modification</string>
+    <string name="change_failed">Password modification failed</string>
+    <string name="add_success">Password added successfully</string>
+    <string name="add_failed">Password addition failed</string>
+    <string name="check_success">Password verification successful</string>
+    <string name="check_failed">Password verification failed</string>
+    <string name="txfail">Update failed, Please take off the sticker and try again.</string>
+    <string name="refresh">Refreshing...Please wait.</string>
+
+
+    <string name="auth_fail">Authentication failed.</string>
+
+    <string name="hold">Do not move the sticker and start the transmission countdown.</string>
+    <string name="nopassword">Tip: This sticker does not currently have a password Or password is closed</string>
+    <string name="txsuccess">Update successfully, Please check the update status</string>
+    <string name="update_successful">Update successful</string>
+    <string name="txing">Updating...</string>
+    <string name="txready">Please touch the Sticker Card</string>
+    <string name="mode_path">default</string>
+    <string name="mode_line">Line</string>
+    <string name="mode_rectangle">Rectangle</string>
+    <string name="mode_circle">Circle</string>
+    <string name="open">open</string>
+    <string name="close">close</string>
+    <string name="add_password_title">Add Password</string>
+    <string name="change_password_title">Change Password</string>
+    <string name="Sure">sure</string>
+    <string name="Cancel">cancle</string>
+    <string name="YES">yes</string>
+    <string name="NO">no</string>
+    <string name="addMessage">Whether to add a password？</string>
+    <string name="changeMessage">Whether to change the password？</string>
+    <string name="old_password">Old password:</string>
+    <string name="new_password">New password:</string>
+    <string name="Already_saved">Already saved</string>
+    <string name="sure_password">Confirm password:</string>
+
+
+    <string name="input_password">Input password:</string>
+    <string name="input_pass">Input Password</string>
+    <string name="commit">Submit</string>
+    <string name="checkNFC">NFC is not enabled, need to turn it on?</string>
+    <string name="go_open">Go Open</string>
+    <string name="gallery">Gallery</string>
+    <string name="add_textBipmap">Add Text Pictures</string>
+    <string name="help">Help</string>
+    <string name="update">Version Update</string>
+    <string name="updateMessage">A new version has been prepared for you. Do you want to install it?</string>
+    <string name="chooseColor">Choose Color</string>
+    <string name="customcolor">Custom Color</string>
+    <string name="red">Red</string>
+    <string name="green">Green</string>
+    <string name="blue">Blue</string>
+    <string name="Save">Save</string>
+    <string name="change_textsize">Text Size</string>
+    <string name="change_typeface">Change Font</string>
+    <string name="delete_pic">Delete</string>
+    <string name="edit_pic">Edit</string>
+    <string name="E1_54inchY">1.54inch e-Paper Y</string>
+    <string name="E1_54inchB">1.54inch e-Paper B</string>
+    <string name="E2_13inch">2.13inch e-Paper</string>
+
+    <string name="E2_9inch">2.9inch e-Paper</string>
+    <string name="E2_9inchB">2.9inch e-Paper B</string>
+    <string name="E4_2inch">4.2inch e-Paper</string>
+    <string name="E4_2inchB">4.2inch e-Paper B</string>
+    <string name="E7_5inch">7.5inch e-Paper</string>
+    <string name="E7_5inch_HD">7.5inch HD e-Paper</string>
+    <string name="E2_7inch">2.7inch e-Paper</string>
+    <string name="select_size">Select e-Paper type</string>
+    <string name="Got_it">Got it</string>
+    <string name="NFC_is_connected">NFC is connected</string>
+
+    <string name="Please_input">Please input</string>
+    <string name="Try">Try it</string>
+    <string name="tips4">Please near your phone to the NFC area of e-Paper for updating</string>
+    <string name="open_close_encryption">Please close NFCTag to NFC sensing area to turn encryption on/off</string>
+    <string name="password">password:</string>
+
+    <string name="encryption">Encryption:</string>
+    <string name="encryption_switch">Encryption switch</string>
+    <string name="encryption_on">Encryption turned on successfully</string>
+    <string name="encryption_off">Encryption turned off successfully</string>
+    <string name="password_error">Password error</string>
+    <string name="password_check">Password length is insufficient or empty</string>
+    <string name="verify_password">verify password</string>
+    <string name="rule_text">0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ`¬!"£$%^*()~=#{}[];':,./?/*-_+&#060;&#062;&#064;&#038;</string>
+
+    <string name="password_type">Support 4~15 digit password</string>
+    <string name="back">Back</string>
+    <string name="change_password">Please close NFCTag to the NFC sensing area to change the password</string>
+    <string name="old_password_error">The old password is incorrect, failed to change the password</string>
+    <string name="password_no_match">New assword and Confirm Password inconsistent!</string>
+    <string name="IO_error">NFC IO error !!!</string>
+    <string name="old_password_error_prompt">Old password error</string>
+
+    <string name="Passwordless_firmware">Passwordless firmware</string>
+    <string-array name="filters">
+        <item>None Effect</item>
+        <item>Gray Effect</item>
+        <item>Block Effect</item>
+        <item>Sketch Effect</item>
+        <item>Neon Effect</item>
+        <item>Portrait Effect</item>
+        <item>Block</item>
+        <item>Dither</item>
+    </string-array>
+    <string-array name="ptionsMenu">
+
+        <item>Open/Close Encrypted</item>
+        <item>Input Password</item>
+        <item>Change Password</item>
+        <item>Help</item>
+        <item>UID</item>
+    </string-array>
+    <string name="Get_uid">Get UID</string>
+    <string name="Get_uid_prompt">Please keep the tag close to the NFC sensing area to get the UID</string>
+    <string name="Choose_e_Paper_model">Choose e-Pape model</string>
+
+    <string name="colours">Colours</string>
+    <string name="confirm_delete">Sure to delete this photo?</string>
+    <string name="Algorithm_activation">Algorithm activating....</string>
+    <string name="Algorithm_activation_END">Activated successfully</string>
+</resources>

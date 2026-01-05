@@ -1,0 +1,148 @@
+<resources>
+    <string name="title_activity_image">ImageActivity</string>
+    <string name="title_activity_draw">DrawActivity</string>
+    <string name="title_activity_password">ChangePasswordActivity</string>
+    <string name="app_name" >NFCTag</string>
+    <string name="TAG_ID">WSDZ10m</string>
+    <string name="adjust">Ajustement</string>
+    <string name="picture">Image</string>
+    <string name="text">Texte</string>
+    <string name="action_settings">Paramètres</string>
+    <string name="password_settings">Mot de passe</string>
+    <string name="action_language">Langue</string>
+    <string name="text_startview">Vous pouvez cliquer sur la zone d\'image ci-dessous pour sélectionner une image.</string>
+    <string name="text_brightness">Brightness</string>
+    <string name="text_contrast">Contrast</string>
+
+    <string name="text_effect">Pixellisation</string>
+    <string-array name="filters">
+        <item>Monochrome</item>
+        <item>Niveaux de gris</item>
+        <item>Modularité</item>
+        <item>Esquisse</item>
+        <item>Effet néon</item>
+        <item>Effet Portrait</item>
+        <item>Bloc de couleur</item>
+        <item>Secousses</item>
+    </string-array>
+    <string-array name="ptionsMenu">
+
+        <item>Activer/Désactiver le mot de passe</item>
+        <item>Entrer le mot de passe</item>
+        <item>Modifier le mot de passe</item>
+        <item>Aide</item>
+        <item>UID</item>
+    </string-array>
+
+
+    <string name="Exit_presentation">Appuyez à nouveau pour quitter l\'application</string>
+    <string name="Already_saved">Déjà sauvegardé</string>
+    <string name="approach">Veuillez approcher la puce</string>
+    <string name="input_or_not">Cette carte est cryptée, voulez-vous entrer un mot de passe ?</string>
+    <string name="reinput_or_not">Le mot de passe a été modifié, souhaitez-vous le réentrer ?</string>
+    <string name="unrecognized">Type de puce non reconnu ?</string>
+    <string name="tips">Conseil système</string>
+    <string name="reapproach">Veuillez rapprocher à nouveau la puce</string>
+    <string name="change_success">Modification du mot de passe réussie</string>
+    <string name="change_failed">Échec de la modification du mot de passe</string>
+    <string name="add_success">Ajout du mot de passe réussi</string>
+    <string name="add_failed">Échec de l\'ajout du mot de passe</string>
+    <string name="check_success">Vérification du mot de passe réussie</string>
+    <string name="check_failed">Échec de la vérification du mot de passe</string>
+
+    <string name="txfail">La puce a quitté la portée de communication, veuillez réessayer</string>
+    <string name="refresh">Rafraîchissement de l\'écran en cours... Ne déplacez pas la puce</string>
+    <string name="auth_fail">Mot de passe incorrect, échec de l\'authentification</string>
+    <string name="hold">Ne déplacez pas la puce, début du compte à rebours de la transmission</string>
+    <string name="nopassword">Conseil : Cette puce n\'a pas de mot de passe ou a le mot de passe désactivé</string>
+    <string name="txsuccess">Mise à jour terminée, veuillez consulter la puce</string>
+    <string name="update_successful">Mise à jour réussie</string>
+    <string name="txing">Mise à jour en cours...</string>
+    <string name="txready">Veuillez rapprocher la puce de la zone NFC du téléphone pour mettre à jour le contenu</string>
+    <string name="mode_path">Par défaut</string>
+    <string name="mode_line">Ligne droite</string>
+    <string name="mode_rectangle">Rectangle</string>
+    <string name="mode_circle">Cercle</string>
+    <string name="open">Ouvrir</string>
+    <string name="close">Fermer</string>
+    <string name="add_password_title">Ajouter un mot de passe</string>
+    <string name="change_password_title">Modifier le mot de passe</string>
+    <string name="Sure">Confirmer</string>
+    <string name="Cancel">Annuler</string>
+    <string name="YES">Oui</string>
+    <string name="NO">Non</string>
+    <string name="addMessage">Souhaitez-vous ajouter un mot de passe ?</string>
+    <string name="changeMessage">Souhaitez-vous modifier le mot de passe ?</string>
+    <string name="old_password">Ancien mot de passe :</string>
+    <string name="new_password">Nouveau mot de passe :</string>
+    <string name="sure_password">Confirmer le mot de passe :</string>
+    <string name="input_password">Entrer le mot de passe :</string>
+    <string name="input_pass">Entrer le mot de passe</string>
+    <string name="commit">Soumettre</string>
+    <string name="checkNFC">NFC non activé, souhaitez-vous l\'activer ?</string>
+    <string name="go_open">Aller activer</string>
+    <string name="gallery">Galerie</string>
+    <string name="add_textBipmap">Ajouter une image de texte</string>
+    <string name="help">Aide</string>
+    <string name="update">Mise à jour de la version</string>
+    <string name="updateMessage">Une nouvelle version est prête, souhaitez-vous l\'installer ?</string>
+    <string name="chooseColor">Choisir la couleur</string>
+    <string name="customcolor">Couleur personnalisée</string>
+    <string name="red">Rouge</string>
+    <string name="green">Vert</string>
+    <string name="blue">Bleu</string>
+    <string name="Save">Sauvegarder</string>
+    <string name="change_textsize">Taille du texte</string>
+    <string name="change_typeface">Changer de police</string>
+    <string name="delete_pic">Supprimer</string>
+    <string name="edit_pic">Gribouillage</string>
+
+    <string name="E1_54inchY">Écran encre électronique 1.54 pouces Y</string>
+    <string name="E1_54inchB">Écran encre électronique 1.54 pouces B</string>
+    <string name="E2_13inch">Écran encre électronique 2.13 pouces</string>
+    <string name="E2_9inch">Écran encre électronique 2.9 pouces</string>
+    <string name="E2_9inchB">Écran encre électronique 2.9 pouces B</string>
+    <string name="E4_2inch">Écran encre électronique 4.2 pouces</string>
+    <string name="E4_2inchB">Écran encre électronique 4.2 pouces B</string>
+    <string name="E7_5inch">Écran encre électronique 7.5 pouces</string>
+    <string name="E7_5inch_HD">Écran encre électronique haute définition 7.5 pouces</string>
+    <string name="E2_7inch">Écran encre électronique 2.7 pouces</string>
+    <string name="select_size">Sélectionner le modèle d\'écran encre électronique</string>
+
+    <string name="Got_it">J\'ai compris</string>
+    <string name="NFC_is_connected">NFC connecté</string>
+    <string name="Try">Essayez maintenant</string>
+    <string name="Please_input">Veuillez entrer</string>
+    <string name="tips4">Veuillez coller la zone de détection NFC du téléphone contre l\'écran pour le rafraîchir</string>
+
+    <string name="open_close_encryption">Approchez la puce de la zone NFC pour activer/désactiver le cryptage</string>
+    <string name="password">Mot de passe :</string>
+    <string name="encryption">Cryptage :</string>
+    <string name="encryption_switch">Activer/Désactiver le cryptage</string>
+    <string name="encryption_on">Cryptage activé avec succès</string>
+    <string name="encryption_off">Cryptage désactivé avec succès</string>
+    <string name="password_error">Mot de passe incorrect</string>
+    <string name="password_check">Longueur du mot de passe insuffisante ou vide</string>
+
+    <string name="verify_password">Vérifier le mot de passe</string>
+    <string name="rule_text">0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ`¬!"£$%^*()~=#{}[];':,./?/*-_+&#060;&#062;&#064;&#038;</string>
+    <string name="password_type">Mot de passe de 4 à 15 caractères</string>
+    <string name="back">Retour</string>
+    <string name="change_password">Approchez la puce de la zone NFC pour modifier le mot de passe</string>
+    <string name="old_password_error">Ancien mot de passe incorrect, échec de la modification</string>
+    <string name="password_no_match">Le nouveau mot de passe et le mot de passe de confirmation ne correspondent pas, veuillez les entrer à nouveau !</string>
+
+    <string name="IO_error">Erreur NFC IO !!!</string>
+    <string name="old_password_error_prompt">Ancien mot de passe incorrect</string>
+    <string name="Passwordless_firmware">Firmware sans mot de passe</string>
+    <string name="Get_uid">Obtenir l\'UID</string>
+    <string name="Get_uid_prompt">Approchez la puce de la zone NFC pour obtenir l\'UID</string>
+    <string name="Choose_e_Paper_model">Veuillez choisir le modèle d\'encre électronique</string>
+
+    <string name="colours">Couleur</string>
+
+    <string name="confirm_delete">Êtes-vous sûr de vouloir supprimer cette photo ?</string>
+
+    <string name="Algorithm_activation">Activation de l\'algorithme en cours....</string>
+    <string name="Algorithm_activation_END">Activation de l\'algorithme réussie</string>
+</resources>
